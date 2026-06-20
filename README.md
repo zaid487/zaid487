@@ -1,7 +1,9 @@
 # Hi, I'm Zaid 👋
 
 🎓 Computer Science Student
+
 💻 C | C++ | Python | Linux
+
 🌐 Networking & Cybersecurity Enthusiast
 
 ## Skills
@@ -19,3 +21,12 @@
 ## Contact
 Email: your@email.com
 LinkedIn: ...
+
+## Projects
+
+🔹 Network Scanner (Python)
+
+🔹 Linux Automation Scripts
+
+🔹 Packet Analyzer
+
