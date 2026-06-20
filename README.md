@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Zaid 👋
 
-<!--
-**zaid487/zaid487** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student
+💻 C | C++ | Python | Linux
+🌐 Networking & Cybersecurity Enthusiast
 
-Here are some ideas to get you started:
+## Skills
+- Linux
+- Networking
+- Python
+- C/C++
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Goals
+- Learn Penetration Testing
+- Build Security Tools
+- Contribute to Open Source
+
+## Contact
+Email: your@email.com
+LinkedIn: ...
