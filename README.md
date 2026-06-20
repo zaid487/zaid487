@@ -19,7 +19,7 @@
 - Contribute to Open Source
 
 ## Contact
-Email: your@email.com
+Email: zaidjerradi827@gmail.com
 LinkedIn: ...
 
 ## Projects
