@@ -24,6 +24,8 @@ LinkedIn: ...
 
 ## Projects
 
+🔄 Currently working on:
+
 🔹 Network Scanner (Python)
 
 🔹 Linux Automation Scripts
